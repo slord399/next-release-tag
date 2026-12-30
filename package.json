@@ -39,7 +39,7 @@
         "patch-package": "^8.0.1",
         "postcss": "8.5.35",
         "prettier": "3.10.3",
-        "rimraf": "6.1.5",
+        "rimraf": "6.1.6",
         "rollup": "5.2.1",
         "tmp": "0.2.7",
         "typescript": "6.0.3",
